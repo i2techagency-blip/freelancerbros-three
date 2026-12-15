@@ -21,9 +21,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/contact</loc>
+    <loc>https://freelancedesignstudio.netlify.app/contact</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  
 </urlset>
